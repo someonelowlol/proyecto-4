@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal de Confirmación Centrado</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- jsPDF Library for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <main class="main-content">
+        <h1>Demo de Modal de Confirmación</h1>
+        <p>Presiona el botón para abrir el modal de confirmación.</p>
+        
+        <button id="openModal" class="demo-btn">Abrir Modal</button>
+    </main>
+    
+    <!-- Overlay del Modal (oculto inicialmente) -->
+    <div id="modalContainer" class="contenedor">
+        <div class="sub-contenedor">
+            <div class="contenido">
+                <div class="icon">
+                    <img src="check-icon.png" alt="Ícono de confirmación" width="50" height="50">
+                </div>
+                <div class="mensaje">
+                    <h3>¡Operación Completada!</h3>
+                    <p>Tu pago ha sido procesado exitosamente. Recibirás un correo de confirmación en breve.</p>
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button class="btn-secundario" id="backBtn">Volver</button>
+                <button class="btn-primario" id="downloadBtn">Descargar Recibo</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
